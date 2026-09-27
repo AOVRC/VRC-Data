@@ -28,11 +28,12 @@ ThistleBunny : 3
 
 # Guides/Event Coordinators
 -Nakuri- : 1
-≺River≻ : 1
 ~Siggy : 1
+≺River≻ : 1
 0xH4NA : 1
 Alex_Fox2040 : 1
 Alia_Atreides : 1
+AngelSlimeCake : 1
 archdeco : 1
 ArmyAnime_15 : 1
 AxelTheVampSlyr : 1
@@ -52,11 +53,13 @@ Deltajack6 : 1
 Den Antares : 1
 Detective Lua : 1
 Ecchi Sketchy : 1
+Ech0_spark : 1
 Epsilon-delta : 1
 FuzzieChikun c470 : 1
 Gegenschein : 1
 Gogglestheref : 1
 ItsTaps : 1
+Jazivel : 1
 JudeAE : 1
 Kelaruj : 1
 lefty7283 : 1
