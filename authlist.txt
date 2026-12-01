@@ -17,10 +17,12 @@ Austen_ : 3
 Benzination : 3
 Carl Pagan : 3
 ChromaCymbidium : 3
+CrimsonRose_ : 3
 Dangleberry : 3
 Dave Dangers : 3
 FoxiwithMoxi : 3
 Jere. : 3
+LemonadeLyric : 3
 MockingOwl : 3
 MrPringlez : 3
 RoyalJoJo : 3
@@ -47,7 +49,6 @@ BulletMagnet009 : 1
 Bunny_Eden : 1
 cmdrbob : 1
 Cophip : 1
-CrimsonRose_ : 1
 deathofcheese : 1
 Deltajack6 : 1
 Den Antares : 1
@@ -63,7 +64,6 @@ Jazivel : 1
 JudeAE : 1
 Kelaruj : 1
 lefty7283 : 1
-LemonadeLyric : 1
 LokiTheSalandit : 1
 Milteo : 1
 MudledWhiteMage : 1
